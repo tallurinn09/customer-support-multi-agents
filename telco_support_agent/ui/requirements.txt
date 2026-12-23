@@ -1,0 +1,23 @@
+# HTTP client for Databricks API calls
+httpx==0.25.2
+
+# Configuration management  
+pydantic[email]==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# YAML configuration
+pyyaml==6.0.1
+
+# Environment variables and settings
+structlog==23.2.0
+
+# Databricks integrations
+databricks-sdk
+
+# MLflow
+mlflow==3.9.0rc0
+
+# dbdemos tracking
+dbdemos_tracker
+databricks-sdk>=0.61.0

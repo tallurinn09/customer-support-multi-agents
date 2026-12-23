@@ -1,0 +1,10 @@
+# Customer Support UI Application
+#
+# Databricks app providing the customer support UI interface
+
+resources:
+  apps:
+    telco_support_agent_ui:
+      name: "telco-support-agent-${bundle.target}"
+      description: "Customer support UI application"
+      source_code_path: ../../telco_support_agent/ui

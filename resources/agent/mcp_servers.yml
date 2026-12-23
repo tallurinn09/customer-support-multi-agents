@@ -1,0 +1,11 @@
+# MCP Servers
+#
+# Databricks apps that provide MCP (Model Context Protocol) servers
+# for agent tools and capabilities
+
+resources:
+  apps:
+    mcp_telco_outage_info:
+      name: "mcp-telco-outage-info-${bundle.target}"
+      description: "MCP Server - Telco outage info"
+      source_code_path: ../../telco_support_agent/mcp_servers/outage_info_server
